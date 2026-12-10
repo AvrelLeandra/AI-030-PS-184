@@ -86,9 +86,3 @@ Each command file is a JSON array of command objects with a `"type"` field:
 | `PAYMENT_RECORD` | `muster_id`, `payment_date` |
 | `ENTITLEMENT_CHECK` | `household_id`, `date` |
 | `DROUGHT_NOTIFICATION` | `block_id`, `date`, `fy` (optional) |
-
----
-
-## Demo Video
-
-- **5-Minute Demo Video**: `[Add demo video URL here before Week 4 final submission]`
